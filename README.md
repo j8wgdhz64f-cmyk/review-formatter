@@ -1,2 +1,72 @@
-# review-formatter
-Minimalistic Review Formatter: an Anki add-on for editing and formatting cards while you review
+# Minimalistic Review Formatter for Anki
+
+**Edit Anki cards while reviewing. Bold, colour and highlight text in Anki without opening the editor.**
+
+A simple, free Anki add-on for fixing typos and marking key facts right on the card.
+
+![Demo: highlight text, change its colour, fix a typo and zoom in while reviewing Anki cards](images/demo.gif)
+
+**Install code:** `1705007196` · [View it on AnkiWeb](https://ankiweb.net/shared/info/1705007196)
+
+## What it does
+
+### 🖍️ Highlight, bold and colour text in Anki
+
+Drag over any text during a review and a small toolbar appears. Bold it, colour it, highlight it, or clear the formatting.
+
+![Formatting toolbar for bold, text colour and highlight on an Anki card](images/1-format.png)
+
+### ✏️ Edit cards during review
+
+Double-click a word and type to fix it on the card. Press Enter to save. Changes are saved to the note, and you can undo them with Edit > Undo.
+
+![Fixing a typo directly on an Anki card during review](images/2-edit.png)
+
+### 🔍 Zoom in on the review screen
+
+Click − or + in the top right corner to make cards bigger or smaller. Your zoom level is remembered.
+
+![Zoom buttons on the Anki review screen](images/3-zoom.png)
+
+## How to install
+
+1. Open Anki on your computer.
+2. Go to **Tools > Add-ons > Get Add-ons**.
+3. Paste the code `1705007196` and click OK.
+4. Restart Anki.
+
+There's nothing to set up. Start reviewing and drag over some text.
+
+## Shortcuts
+
+| Action | How |
+|---|---|
+| Edit a word | Double-click it |
+| Add text to a field | Double-click blank space next to it |
+| New line while typing | Shift+Enter |
+| Save | Enter, Esc or click elsewhere |
+| Zoom in, out or reset | Ctrl and =, - or 0 (Cmd on a Mac) |
+
+To turn off double-click typing or the zoom buttons, go to **Tools > Add-ons > Review Formatter > Config**, then restart Anki.
+
+## Common questions
+
+**How do I edit an Anki card while reviewing?**
+Install the add-on, then double-click the word you want to change. Type the fix and press Enter.
+
+**How do I highlight text in Anki?**
+Drag over the text during a review, then click the highlighter in the toolbar. The arrow next to it changes the colour.
+
+**Does it work on AnkiMobile or AnkiDroid?**
+No, add-ons only run on the computer version of Anki. The changes you make do sync to your phone.
+
+**Which Anki versions does it support?**
+Anki 2.1.50 and later. It has been tested on 25.09.2.
+
+**What can't it do?**
+Typing isn't available for hidden clozes, sounds or maths, and text that comes from the card template can't be changed on the card.
+
+## Feedback and support
+
+- 💬 Found a bug or got an idea? [Leave a comment on AnkiWeb](https://ankiweb.net/shared/review/1705007196).
+- ☕ This add-on is free. My coffee isn't. [Buy me a coffee](https://buymeacoffee.com/kennylnx).
