@@ -12,7 +12,7 @@ A simple, free Anki add-on for fixing typos and marking key facts right on the c
 
 ### 🖍️ Highlight, bold and colour text in Anki
 
-Drag over any text during a review and a small toolbar appears. Bold it, colour it, highlight it, or clear the formatting.
+Drag over any text during a review and a small toolbar appears. Bold it, colour it, highlight it, or clear the formatting. Changed your mind? Select the text again and click the rubber to remove its formatting.
 
 ![Formatting toolbar for bold, text colour and highlight on an Anki card](images/1-format.png)
 
