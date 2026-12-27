@@ -22,6 +22,12 @@ Double-click a word and type to fix it on the card. Press Enter to save. Changes
 
 ![Fixing a typo directly on an Anki card during review](images/2-edit.png)
 
+### 🧩 Edit cloze cards during review
+
+Show the answer and double-click the sentence. The `{{c1::…}}` symbols appear in grey while you type, so you can change which words are hidden or add a hint. They disappear again when you save.
+
+![Editing the cloze symbols directly on an Anki card during review](images/4-cloze.png)
+
 ### 🔍 Zoom in on the review screen
 
 Click − or + in the top right corner to make cards bigger or smaller. Your zoom level is remembered.
@@ -45,6 +51,7 @@ There's nothing to set up. Start reviewing and drag over some text.
 | Add text to a field | Double-click blank space next to it |
 | New line while typing | Shift+Enter |
 | Save | Enter, Esc or click elsewhere |
+| Hide a word on a cloze card | Show the answer, double-click the word and type `{{c1::word}}` |
 | Zoom in, out or reset | Ctrl and =, - or 0 (Cmd on a Mac) |
 
 To turn off double-click typing or the zoom buttons, go to **Tools > Add-ons > Review Formatter > Config**, then restart Anki.
@@ -57,14 +64,17 @@ Install the add-on, then double-click the word you want to change. Type the fix 
 **How do I highlight text in Anki?**
 Drag over the text during a review, then click the highlighter in the toolbar. The arrow next to it changes the colour.
 
+**Can I change a cloze deletion while reviewing?**
+Yes. Show the answer, double-click the sentence and edit the `{{c1::…}}` around a word. Typing `{{c2::…}}` where there was no c2 also adds a new card, just like in Anki's editor.
+
 **Does it work on AnkiMobile or AnkiDroid?**
 No, add-ons only run on the computer version of Anki. The changes you make do sync to your phone.
 
 **Which Anki versions does it support?**
-Anki 2.1.50 and later. It has been tested on 25.09.2.
+Anki 2.1.50 and later. It has been tested on several versions from 2.1.54 to 26.11.
 
 **What can't it do?**
-On cloze cards, show the answer first, then double-click to type. Bold, colour and highlight work on both sides. Formulas and sound buttons can't be edited on the card, but the words around them can. Text that comes from the card template can't be changed on the card.
+You can't type on the question side of a cloze card, because that would give away the answer. Bold, colour and highlight work on both sides. Formulas and sound buttons can't be edited on the card, but the words around them can. Text that comes from the card template can't be changed on the card.
 
 ## Feedback and support
 
