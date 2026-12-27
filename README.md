@@ -64,7 +64,7 @@ No, add-ons only run on the computer version of Anki. The changes you make do sy
 Anki 2.1.50 and later. It has been tested on 25.09.2.
 
 **What can't it do?**
-Typing isn't available for hidden clozes, sounds or maths, and text that comes from the card template can't be changed on the card.
+On cloze cards, show the answer first, then double-click to type. Bold, colour and highlight work on both sides. Formulas and sound buttons can't be edited on the card, but the words around them can. Text that comes from the card template can't be changed on the card.
 
 ## Feedback and support
 
