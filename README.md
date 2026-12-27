@@ -69,4 +69,4 @@ Typing isn't available for hidden clozes, sounds or maths, and text that comes f
 ## Feedback and support
 
 - 💬 Found a bug or got an idea? [Leave a comment on AnkiWeb](https://ankiweb.net/shared/review/1705007196).
-- ☕ This add-on is free. If it saves you some time and you feel like it, you can [buy me a coffee](https://buymeacoffee.com/kennylnx). No pressure at all.
+- ☕ This add-on is free, and I'm just happy if it makes your reviews a little easier. If you ever feel like [buying me a coffee](https://buymeacoffee.com/kennylnx), that's very kind of you, and it's completely optional. Thank you for giving it a try!
