@@ -14,17 +14,11 @@ A simple, free Anki add-on for the cards that make you go "but why?". It works w
 
 ## What it does
 
-### 🖍️ Highlight text on a card and ask Claude about it
+### 🖍️ Ask about text, or 🖼️ part of an image
 
-Drag over any words during a review, or double-click one, and a small type bar appears right there. Type your question and press Enter.
+<img src="images/ask-text.png" alt="Highlighting text on an Anki card and asking Claude about it" width="49%"> <img src="images/ask-image.png" alt="Dragging a box over part of an image on an Anki card to ask about it" width="49%">
 
-![Type bar under highlighted text on an Anki card](images/1-highlight.png)
-
-### 🖼️ Ask about part of an image
-
-Drag a box over a diagram, X-ray, graph or histology slide and ask about just that part. You can resize the box, or click ✕ to cancel.
-
-![Box drawn over part of an image on an Anki card, with a question](images/2-image.png)
+**Text:** drag over any words, or double-click one. **Images:** drag a box over just the part you mean, on a diagram, X-ray, graph or histology slide. A small type bar appears right there, so type your question and press Enter. Changed your mind? Press Esc or click ✕.
 
 ### 👀 Claude sees the card, not just the words
 
