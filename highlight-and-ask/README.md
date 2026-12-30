@@ -1,8 +1,10 @@
-# Highlight & Ask: ask Claude AI about your Anki cards
+# Highlight & Ask (for Claude AI): ask about your Anki cards
 
-**Highlight text or part of an image on an Anki card, type a question and get an AI explanation while you review.**
+**Highlight text or part of an image on an Anki card, type a question and get an explanation from Claude while you review.**
 
-A simple, free Anki add-on for the cards that make you go "but why?". It works with the Claude app and with claude.ai, and it doesn't need an API key.
+🤖 **This add-on only works with Claude.** You need a Claude account. It doesn't work with ChatGPT, Gemini or other AIs.
+
+A simple, free Anki add-on for the cards that make you go "but why?". It works with the Claude app and with claude.ai, and you don't need an API key.
 
 ![Demo: highlight text on an Anki card, ask Claude AI about it, then draw a box on an image and ask about that](images/demo.gif)
 
@@ -12,7 +14,7 @@ A simple, free Anki add-on for the cards that make you go "but why?". It works w
 
 ## What it does
 
-### 🖍️ Highlight text on a card and ask AI about it
+### 🖍️ Highlight text on a card and ask Claude about it
 
 Drag over any words during a review, or double-click one, and a small type bar appears right there. Type your question and press Enter.
 
@@ -59,7 +61,10 @@ To change the key, your projects or where Claude opens, go to **Tools > Highligh
 
 ## Common questions
 
-**How do I ask AI about an Anki card?**
+**Does it work with ChatGPT, Gemini or other AIs?**
+No, only with Claude.
+
+**How do I ask Claude about an Anki card?**
 Install the add-on, highlight the part you don't understand during a review, type your question and press Enter. Claude opens, and you paste the picture of your card there.
 
 **Do I need an API key?**
@@ -81,7 +86,7 @@ No, add-ons only run on the computer version of Anki.
 Anki 23.10 and later. It has been tested on 23.12, 24.11, 25.09 and 26.11.
 
 **Is it made by Anthropic?**
-No. It's an independent add-on that isn't made or endorsed by Anthropic, the company behind Claude. AI can also get things wrong, so check anything important against your notes.
+No. It's an independent add-on that isn't made or endorsed by Anthropic, the company behind Claude. Claude can also get things wrong, so check anything important against your notes.
 
 ## Feedback and support
 
