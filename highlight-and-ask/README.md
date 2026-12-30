@@ -2,7 +2,7 @@
 
 **Highlight text or part of an image on an Anki card, type a question and get an explanation from Claude while you review.**
 
-🤖 **This add-on only works with Claude.** You need a Claude account. It doesn't work with ChatGPT, Gemini or other AIs.
+🤖 **It currently only supports Claude**, so you need a Claude account. Would you like it to work with another AI? I'm happy to support others depending on demand, so let me know [in the comments](https://ankiweb.net/shared/review/2021437803).
 
 A simple, free Anki add-on for the cards that make you go "but why?". It works with the Claude app and with claude.ai, and you don't need an API key.
 
@@ -62,7 +62,7 @@ To change the key, your projects or where Claude opens, go to **Tools > Highligh
 ## Common questions
 
 **Does it work with ChatGPT, Gemini or other AIs?**
-No, only with Claude.
+Not yet. It currently only supports Claude, and I'm happy to support others depending on demand. If you'd like that, tell me which one [in the comments](https://ankiweb.net/shared/review/2021437803).
 
 **How do I ask Claude about an Anki card?**
 Install the add-on, highlight the part you don't understand during a review, type your question and press Enter. Claude opens, and you paste the picture of your card there.
