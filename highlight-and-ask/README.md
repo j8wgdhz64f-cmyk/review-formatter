@@ -6,7 +6,7 @@
 
 A simple, free Anki add-on for the cards that make you go "but why?". It works with the Claude app and with claude.ai, and you don't need an API key.
 
-![Demo: highlight text on an Anki card, ask Claude AI about it, then draw a box on an image and ask about that](images/demo.gif)
+<img src="images/demo-text.gif" alt="Demo: highlighting text on an Anki card and asking Claude AI about it" width="49%"> <img src="images/demo-image.gif" alt="Demo: dragging a box over part of an image on an Anki card and asking Claude AI about it" width="49%">
 
 **Install code:** `2021437803` · [View it on AnkiWeb](https://ankiweb.net/shared/info/2021437803)
 
@@ -15,8 +15,6 @@ A simple, free Anki add-on for the cards that make you go "but why?". It works w
 ## What it does
 
 ### 🖍️ Ask about text, or 🖼️ part of an image
-
-<img src="images/ask-text.png" alt="Highlighting text on an Anki card and asking Claude about it" width="49%"> <img src="images/ask-image.png" alt="Dragging a box over part of an image on an Anki card to ask about it" width="49%">
 
 **Text:** drag over any words, or double-click one. **Images:** drag a box over just the part you mean, on a diagram, X-ray, graph or histology slide. A small type bar appears right there, so type your question and press Enter. Changed your mind? Press Esc or click ✕.
 
