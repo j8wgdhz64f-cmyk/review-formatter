@@ -1,4 +1,4 @@
-# Highlight & Ask (for Claude AI): ask about your Anki cards
+# Highlight & Ask: ask AI about your Anki cards while reviewing
 
 **Highlight text or part of an image on an Anki card, type a question and get an explanation from Claude while you review.**
 
