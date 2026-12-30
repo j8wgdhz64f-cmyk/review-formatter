@@ -22,7 +22,7 @@ A simple, free Anki add-on for the cards that make you go "but why?". It works w
 
 ### 👀 Claude sees the card, not just the words
 
-Your question goes over with a picture of the card, and the part you marked stands out. Press Ctrl+V (Cmd+V on a Mac), then Enter, and read the answer.
+Your question goes over with a picture of the card, and the part you marked stands out. Press Ctrl+V (Cmd+V on a Mac), then Enter, and read the answer. In a new chat in the Claude app, your question is already typed in for you.
 
 ![Picture of the Anki card with the highlight, and an AI explanation below it](images/3-answer.png)
 
@@ -65,7 +65,7 @@ Install the add-on, highlight the part you don't understand during a review, typ
 No. You need a Claude account, and the add-on opens the Claude app or website you already use.
 
 **Does it send my cards anywhere?**
-Not by itself. It puts a picture of the card on your clipboard and opens Claude. Nothing reaches Claude until you paste it and press Enter.
+Not by itself. It puts a picture of the card on your clipboard and opens Claude. In a new chat in the Claude app, it also fills in your question. Nothing is sent until you press Enter there.
 
 **How do I use it with a Claude project?**
 Click the name in the type bar, choose **Add a Claude project or chat**, then drag the project from Claude onto the window or paste its link.
