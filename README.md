@@ -79,4 +79,5 @@ You can't type on the question side of a cloze card, because that would give awa
 ## Feedback and support
 
 - 💬 Found a bug or got an idea? [Leave a comment on AnkiWeb](https://ankiweb.net/shared/review/1705007196).
+- 🤖 Want to ask AI about a card while you review? Have a look at my other free add-on, [Highlight & Ask](highlight-and-ask/README.md).
 - ☕ This add-on is free, and I'm just happy if it makes your reviews a little easier. If you ever feel like [buying me a coffee](https://buymeacoffee.com/kennylnx), that's very kind of you, and it's completely optional. Thank you for giving it a try!
